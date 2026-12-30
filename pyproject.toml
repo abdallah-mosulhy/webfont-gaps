@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webfont-gaps"
+version = "1.0.0"
+description = "Trace translation characters to CSS unicode-range exclusions and missing webfont mappings"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["fonttools>=4.55,<5", "brotli>=1.1,<2", "tinycss2>=1.4,<2"]
+authors = [{name = "Abdallah Mosulhy"}]
+keywords = ["webfonts", "unicode", "i18n", "woff2", "css"]
+
+[project.urls]
+Repository = "https://github.com/abdallah-mosulhy/webfont-gaps"
+Issues = "https://github.com/abdallah-mosulhy/webfont-gaps/issues"
+
+[project.scripts]
+webfont-gaps = "webfont_gaps:main"
+
+[tool.setuptools]
+py-modules = ["webfont_gaps", "webfont_report", "webfont_demo"]

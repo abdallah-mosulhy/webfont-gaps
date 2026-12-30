@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 332" role="img" aria-labelledby="title desc">
+  <title id="title">Three causes of unexpected webfont fallback</title>
+  <desc id="desc">A euro sign is excluded by CSS. A double dagger is absent from the font. A letter a and its acute accent are split across two rules.</desc>
+  <rect width="1000" height="332" rx="20" fill="#f7f4ec"/>
+  <g font-family="system-ui, sans-serif" fill="#202b4d">
+    <g font-size="16" font-weight="600" letter-spacing="1.6">
+      <text x="34" y="38">CHECKOUT.JSON</text>
+      <text x="968" y="38" text-anchor="end">EXAMPLE  /  400 NORMAL</text>
+    </g>
+    <g fill="#fff" stroke="#dedbcf">
+      <rect x="28" y="62" width="302" height="242" rx="14"/>
+      <rect x="349" y="62" width="302" height="242" rx="14"/>
+      <rect x="670" y="62" width="302" height="242" rx="14"/>
+    </g>
+    <g font-family="Georgia,serif" font-size="68">
+      <text x="50" y="146">€</text>
+      <text x="371" y="146">‡</text>
+      <text x="692" y="146">á</text>
+    </g>
+    <g font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#48516a">
+      <text x="306" y="110" text-anchor="end">U+20AC</text>
+      <text x="627" y="110" text-anchor="end">U+2021</text>
+      <text x="948" y="110" text-anchor="end">U+0061 U+0301</text>
+    </g>
+    <path d="M50 172H307 M371 172H628 M692 172H949" fill="none" stroke="#dedbcf"/>
+    <g font-size="23" font-weight="700">
+      <text x="50" y="210" fill="#91420e">Excluded by CSS</text>
+      <text x="371" y="210" fill="#a3254a">Absent from fonts</text>
+      <text x="692" y="210" fill="#5841a6">Split across rules</text>
+    </g>
+    <g font-size="18">
+      <text x="50" y="247">The file maps it. Review</text>
+      <text x="50" y="273">the range on line 1.</text>
+      <text x="371" y="247">Check the subset or</text>
+      <text x="371" y="273">choose a fallback.</text>
+      <text x="692" y="247">Check the letter and its</text>
+      <text x="692" y="273">combining mark together.</text>
+    </g>
+  </g>
+</svg>

@@ -1,10 +1,19 @@
-# Webfont Gaps
+# Webfont Gaps · CSS and webfont language coverage
 
 **Find out why a character in your translations falls outside your webfont coverage.** Check local CSS, the actual font files and the strings you ship. See which translation keys are affected and where a CSS change might help.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#webfont-gaps) · [Downloads](https://github.com/abdallah-mosulhy/webfont-gaps/releases/latest) · No sign-in
+
 [Download the sample HTML report](https://github.com/abdallah-mosulhy/webfont-gaps/releases/latest/download/webfont-report.html) · [العربية](README_AR.md) · [Use in CI](#check-a-build)
 
+[![Arabic letter → Check CSS ranges → Check font glyph](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#webfont-gaps)
+
+<details>
+<summary>View the original still image</summary>
+
 ![A euro sign excluded by CSS, a double dagger absent from the files, and a combining accent split across rules](example.svg)
+
+</details>
 
 The same symptom can have different causes. In the demo, adding `U+20AC` to the Latin rule would admit the euro sign already in that file. Adding `U+2021` cannot make the double dagger appear because none of the selected fonts map it.
 
@@ -81,3 +90,8 @@ python -W error -m unittest
 The tests generate their own font files and compare 180 randomized sets of mappings and descriptors with an independent coverage calculation.
 
 [MIT license](LICENSE) · [FontTools](https://fonttools.readthedocs.io/) · [tinycss2](https://doc.courtbouillon.org/tinycss2/stable/)
+
+## Related tools
+
+- [ARB Atlas](https://github.com/abdallah-mosulhy/arb-atlas) — Find missing Flutter translations and trace fallbacks to source files.
+- [Bidi Assert](https://github.com/abdallah-mosulhy/bidi-assert) — Check how mixed Arabic and Latin text actually reads on screen.
